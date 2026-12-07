@@ -84,8 +84,7 @@ foreach ($nesids as $stnName => $nesid) {
         // Station-specific adjustments
         switch ($stnName) {
             case 'uppercruickshank':
-                $processArray['SDepth'] = ($processArray['SDepth'] - (609.7 - 572.1))
-                                         * sqrt(($processArray['Temp'] + 273.15) / 273.15);
+                $processArray['SDepth'] = $processArray['SDepth'] * sqrt(($processArray['Temp'] + 273.15) / 273.15);
                 $processArray['PC'] *= 1000;
                 $processArray['SWE'] *= $processArray['SWE'] - 35;
                 break;
